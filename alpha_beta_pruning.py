@@ -56,6 +56,9 @@ def alpha_beta_search(values, depth, branching_factor):
 
 
 if __name__ == "__main__":
+    print("Name: Siva Sainath Reddy Bandi")
+    print("USN: 1WN24CS061")
+    print()
     depth = int(input("Enter tree depth (number of levels below root): "))
     branching_factor = int(input("Enter branching factor (children per node): "))
 

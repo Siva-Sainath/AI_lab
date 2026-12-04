@@ -1,6 +1,10 @@
 import math
 import random
 
+print("Name: Siva Sainath Reddy Bandi")
+print("USN: 1WN24CS061")
+print()
+
 DRIVER_DESTINATIONS = [(10, 12), (25, 30), (5, 8), (40, 45)]
 PARKING_SPOTS = [(8, 10), (20, 28), (30, 35), (2, 7), (42, 50)]
 
